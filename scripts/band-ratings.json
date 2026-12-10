@@ -3936,5 +3936,33 @@
     ],
     "exampleTitle": "Sherman Artists Open Studios — 6th Annual",
     "researchedAt": "2026-11-26"
+  },
+  "litchfield holiday stroll communal dinners": {
+    "displayName": "Litchfield Holiday Stroll & Communal Dinners",
+    "funQuality": 7,
+    "tier": "non-music",
+    "isMusicAct": false,
+    "draw": "A well-established annual town tradition combining a free shopping stroll around Litchfield Green with communal holiday dinners; it draws local families, shoppers, and school choral/caroling groups but has no regional press or large-scale draw beyond the town itself.",
+    "confidence": "high",
+    "sources": [
+      "https://visitlitchfieldct.com/holiday-magic-in-litchfield-bantam-2026-guide-to-events-workshops-markets/",
+      "https://visitlitchfieldct.com/litchfield-holiday-events-to-make-the-2024-season-special/"
+    ],
+    "exampleTitle": "Litchfield Holiday Stroll & Communal Dinners",
+    "researchedAt": "2026-12-09"
+  },
+  "new milford s merry market": {
+    "displayName": "New Milford's Merry Market",
+    "funQuality": 6.5,
+    "tier": "non-music",
+    "isMusicAct": false,
+    "draw": "A small indoor holiday vendor/craft market at a community center featuring local makers and artisans; similar in scale to other recurring Pettibone Center craft fairs and tag sales with no evidence of significant attendance or regional notice.",
+    "confidence": "medium",
+    "sources": [
+      "https://allevents.in/new-milford",
+      "https://stayhappening.com/new+milford"
+    ],
+    "exampleTitle": "New Milford's Merry Market",
+    "researchedAt": "2026-12-09"
   }
 }
