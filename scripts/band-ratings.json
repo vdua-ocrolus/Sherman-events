@@ -3964,5 +3964,21 @@
     ],
     "exampleTitle": "New Milford's Merry Market",
     "researchedAt": "2026-12-09"
+  },
+  "the steely dan experience new milford ct housatonic river brewing": {
+    "displayName": "The Steely Dan Experience (New Milford, CT — Housatonic River Brewing)",
+    "funQuality": 7.3,
+    "tier": "popular-local-or-tribute",
+    "isMusicAct": true,
+    "draw": "A professional seven-piece NY-area Steely Dan tribute band (also performing as 'Kid Charlemagne — The Steely Dan Experience') with members who have side credits at venues like the Blue Note Jazz Club and Konzerthaus Berlin, but the band itself plays small venues like Towne Crier Café and local breweries rather than casinos, major theaters, or festivals, with no evidence of a large dedicated following or press coverage beyond local listings.",
+    "confidence": "medium",
+    "sources": [
+      "https://steelydanexperience.com/meet-the-band",
+      "https://thebeaconbeaconny.com/events/kid-charlemagne-the-steely-dan-experience/",
+      "https://patch.com/connecticut/newmilford/new-milfords-full-weekend-guide-almost-maine-closes-steely-dan-experience",
+      "https://candlewoodlakeevents.com/towns/new-milford/"
+    ],
+    "exampleTitle": "The Steely Dan Experience — Live Music / Steely Dan Tribute at Housatonic River Brewing, New Milford, CT",
+    "researchedAt": "2026-12-17"
   }
 }
