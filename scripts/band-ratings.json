@@ -3980,5 +3980,19 @@
     ],
     "exampleTitle": "The Steely Dan Experience — Live Music / Steely Dan Tribute at Housatonic River Brewing, New Milford, CT",
     "researchedAt": "2026-12-17"
+  },
+  "all ages discovery tour family art program": {
+    "displayName": "All Ages Discovery Tour (Family Art Program)",
+    "funQuality": 6,
+    "tier": "non-music",
+    "isMusicAct": false,
+    "draw": "A free, recurring monthly museum educator-led gallery tour for families at The Aldrich Contemporary Art Museum; it's a low-key community/educational program with no attendance figures, press coverage, or notable draw beyond local museum visitors.",
+    "confidence": "high",
+    "sources": [
+      "https://thealdrich.org/learn",
+      "https://thealdrich.org/learn/children-and-family-programs"
+    ],
+    "exampleTitle": "All Ages Discovery Tour — Family Art Program at The Aldrich Contemporary Art Museum, Ridgefield, CT",
+    "researchedAt": "2026-12-24"
   }
 }
