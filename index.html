@@ -1050,57 +1050,26 @@ function initClickTracking() {
 /* EVENTS_DATA:START — do not edit between the markers; this block is overwritten by the daily refresh */
 const EVENTS_DATA = {
   "lastUpdated": "Dec 24, 2026",
-  "tonight": [],
+  "tonight": [
+    {
+      "name": "Darik and The Funbags at Woodbury Brewing Company",
+      "venue": "Woodbury Brewing Company",
+      "time": "8:00PM",
+      "price": ""
+    },
+    {
+      "name": "A Celtic Wintertide",
+      "venue": "St. Andrew's Church",
+      "time": "4:00PM",
+      "price": ""
+    }
+  ],
   "weeks": [
     {
       "id": "week1",
-      "title": "Week 1 · December 25–27",
+      "title": "Week 1 · December 26–27",
       "open": true,
       "events": [
-        {
-          "funQuality": 7.8,
-          "title": "Christmas Eve and New Year's Eve at the Fife 'n Drum",
-          "url": "https://litchfieldmagazine.com/events/christmas-eve-and-new-years-eve-at-the-fife-n-drum/",
-          "dateLabel": "Thu Dec 24",
-          "time": "See website",
-          "venue": "Fife 'n Drum Restaurant & Inn",
-          "venueType": "litchfield",
-          "town": "Kent, CT",
-          "dist": "~18 mi",
-          "type": "Holiday / Piano Lounge",
-          "priceType": "free",
-          "priceLabel": "No cover",
-          "desc": "The Fife 'n Drum celebrates its 53rd Christmas Eve in Kent, with pianist Larry Ham performing in the lounge as part of a long-running local holiday tradition.",
-          "source": "litchfieldmagazine.com",
-          "sourceUrl": "https://litchfieldmagazine.com/events/christmas-eve-and-new-years-eve-at-the-fife-n-drum/",
-          "isTonight": false,
-          "isPast": true,
-          "isNF": false,
-          "funQualityNote": null,
-          "score": 7.7
-        },
-        {
-          "funQuality": 6.8,
-          "title": "Christmas Eve at Hopkins Vineyard",
-          "url": "https://litchfieldmagazine.com/events/christmas-eve-at-hopkins-vineyard/",
-          "dateLabel": "Thu Dec 24",
-          "time": "11:00AM–4:00PM",
-          "venue": "Hopkins Vineyard",
-          "venueType": "litchfield",
-          "town": "Warren, CT",
-          "dist": "~19 mi",
-          "type": "Holiday / Wine Tasting",
-          "priceType": "free",
-          "priceLabel": "Free entry",
-          "desc": "Pick up a last-minute bottle or gift with a view of Lake Waramaug before the holiday at Hopkins Vineyard's Christmas Eve hours.",
-          "source": "litchfieldmagazine.com",
-          "sourceUrl": "https://litchfieldmagazine.com/events/christmas-eve-at-hopkins-vineyard/",
-          "isTonight": false,
-          "isPast": true,
-          "isNF": false,
-          "funQualityNote": null,
-          "score": 6.7
-        },
         {
           "funQuality": 6.8,
           "title": "Darik and The Funbags at Woodbury Brewing Company",
@@ -1117,7 +1086,7 @@ const EVENTS_DATA = {
           "desc": "Work off the holiday cookies with a night of live music from Darik and The Funbags at Woodbury Brewing Company.",
           "source": "litchfieldmagazine.com",
           "sourceUrl": "https://litchfieldmagazine.com/events/darik-and-the-funbags-at-woodbury-brewing-company/",
-          "isTonight": false,
+          "isTonight": true,
           "isPast": false,
           "isNF": false,
           "funQualityNote": null,
@@ -1139,7 +1108,7 @@ const EVENTS_DATA = {
           "desc": "A Celtic Wintertide immerses listeners in the warmth of traditional Celtic holiday music at St. Andrew's Church in Kent.",
           "source": "litchfieldmagazine.com",
           "sourceUrl": "https://litchfieldmagazine.com/events/a-celtic-wintertide/",
-          "isTonight": false,
+          "isTonight": true,
           "isPast": false,
           "isNF": false,
           "funQualityNote": null,
